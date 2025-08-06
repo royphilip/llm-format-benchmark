@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this benchmark software or its dataset, please cite this repository."
+type: software
+title: "LLM Format Benchmark (JSON vs. XML)"
+version: "1.0.0"
+date-released: 2026-12-02
+authors:
+  - family-names: Philip
+    given-names: Roy
+repository-code: "https://github.com/royphilip/llm-format-benchmark"
+url: "https://royphilip.xyz/blog/json-vs-xml-llm-showdown/"
+license: MIT
+keywords:
+  - large language models
+  - benchmark
+  - JSON
+  - XML
+  - prompt formatting
+  - instruction adherence

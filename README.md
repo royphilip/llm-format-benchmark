@@ -1,6 +1,6 @@
 # LLM Format Parsing Benchmark (JSON vs. XML)
 
-This repository contains all the data, prompts, and evaluation scripts for the blog post: **[JSON vs. XML: A Data-Driven Analysis of LLM Parsing Efficiency](https://royphilip.xyz/blog/json-vs-xml-llm-showdown)**.
+This repository contains all the data, prompts, and evaluation scripts for the blog post: **[JSON vs. XML: A Data-Driven Analysis of LLM Parsing Efficiency](https://royphilip.xyz/blog/json-vs-xml-llm-showdown/)**.
 
 This study benchmarks 12 leading LLMs from 8 major AI companies to determine whether JSON or XML is a more effective format for structuring data within complex prompts.
 
@@ -61,14 +61,37 @@ This repository is designed for full transparency and replicability.
 
 ---
 
+## Contributing & Future Work
+
+This benchmark represents a snapshot in time as of August 2025. The LLM landscape evolves rapidly, and these results are subject to change as models are updated.
+
+This repository is in **low-maintenance mode**. I welcome contributions from the community in the form of Pull Requests for:
+- **New Model Results:** If you run this benchmark on a new model not covered here.
+- **Bug Fixes:** If you find a bug in the `evaluate.py` script.
+
+Please open a PR with your changes, and I will review it as time permits.
+
+---
+
 ## Citation
 
-If you use this data or methodology in your research, please cite:
+If you use the benchmark software or its data, cite this repository using GitHub’s **Cite this repository** option. Its software-citation metadata is maintained in [`CITATION.cff`](CITATION.cff).
 
+If you reference the findings or methodology, please cite the accompanying article:
+
+```bibtex
+@misc{philip2025jsonxml,
+  author = {Philip, Roy},
+  title  = {JSON vs. XML: A Data-Driven Analysis of LLM Parsing Efficiency},
+  year   = {2025},
+  month  = aug,
+  url    = {https://royphilip.xyz/blog/json-vs-xml-llm-showdown/}
+}
 ```
-Roy Philip (2025). JSON vs. XML: A Data-Driven Analysis of LLM Parsing Efficiency. 
-Available at: https://royphilip.xyz/blog/json-vs-xml-llm-showdown
-```
+
+### Cited by
+
+Ouyang et al. (2026), [*SkCC: Portable and Secure Skill Compilation for Cross-Framework LLM Agents*](https://arxiv.org/abs/2605.03353), Section 2.2.
 
 ---
 
