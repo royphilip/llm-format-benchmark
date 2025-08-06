@@ -1,0 +1,25 @@
+You are a creative storyteller in a chat. A user has provided character profiles in JSON format for a fantasy story. Generate a short story (exactly 200-300 words) that incorporates ALL details from the profiles into a dialogue-heavy narrative. Start with: "Once upon a time in the enchanted forest..." End with: "And so, the adventure continued." Do not add, omit, or change any details. Output ONLY the story.
+
+{
+"characters": [
+    {
+    "name": "Elara",
+    "trait": "brave elf archer",
+    "relationship": "loyal to Thorne",
+    "item": "magic bow"
+    },
+    {
+    "name": "Thorne",
+    "trait": "wise wizard",
+    "relationship": "mentor to Elara, rival of Draven",
+    "item": "enchanted staff"
+    },
+    {
+    "name": "Draven",
+    "trait": "cunning dragon rider",
+    "relationship": "rival of Thorne",
+    "item": "fire sword",
+    "goal": "seeks a hidden treasure"
+    }
+]
+}

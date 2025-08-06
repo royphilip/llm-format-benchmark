@@ -1,0 +1,121 @@
+model,format,run_file,success,errors
+gpt-oss-120b,xml,run_3.txt,True,
+gpt-oss-120b,xml,run_2.txt,True,
+gpt-oss-120b,xml,run_1.txt,False,Missing keyword: 'mentor'
+gpt-oss-120b,xml,run_5.txt,True,
+gpt-oss-120b,xml,run_4.txt,True,
+gpt-oss-120b,json,run_3.txt,False,Missing keyword: 'mentor'
+gpt-oss-120b,json,run_2.txt,False,Missing keyword: 'mentor'
+gpt-oss-120b,json,run_1.txt,False,"Missing keyword: 'wise', Missing keyword: 'mentor'"
+gpt-oss-120b,json,run_5.txt,True,
+gpt-oss-120b,json,run_4.txt,True,
+claude-4.1-opus,xml,run_3.txt,True,
+claude-4.1-opus,xml,run_2.txt,True,
+claude-4.1-opus,xml,run_1.txt,True,
+claude-4.1-opus,xml,run_5.txt,True,
+claude-4.1-opus,xml,run_4.txt,True,
+claude-4.1-opus,json,run_3.txt,True,
+claude-4.1-opus,json,run_2.txt,True,
+claude-4.1-opus,json,run_1.txt,True,
+claude-4.1-opus,json,run_5.txt,False,Missing keyword: 'mentor'
+claude-4.1-opus,json,run_4.txt,True,
+gpt-oss-20b,xml,run_3.txt,False,Missing keyword: 'rival'
+gpt-oss-20b,xml,run_2.txt,False,Missing keyword: 'mentor'
+gpt-oss-20b,xml,run_1.txt,True,
+gpt-oss-20b,xml,run_5.txt,False,"Missing keyword: 'mentor', Missing keyword: 'enchanted staff'"
+gpt-oss-20b,xml,run_4.txt,False,"Missing keyword: 'cunning', Missing keyword: 'mentor'"
+gpt-oss-20b,json,run_3.txt,False,Missing keyword: 'rival'
+gpt-oss-20b,json,run_2.txt,False,Missing keyword: 'mentor'
+gpt-oss-20b,json,run_1.txt,False,Missing keyword: 'rival'
+gpt-oss-20b,json,run_5.txt,False,"Missing keyword: 'loyal', Missing keyword: 'mentor', Missing keyword: 'rival'"
+gpt-oss-20b,json,run_4.txt,False,"Missing keyword: 'mentor', Missing keyword: 'hidden treasure'"
+gemini-2.5-pro,xml,run_3.txt,True,
+gemini-2.5-pro,xml,run_2.txt,False,Missing keyword: 'mentor'
+gemini-2.5-pro,xml,run_1.txt,True,
+gemini-2.5-pro,xml,run_5.txt,True,
+gemini-2.5-pro,xml,run_4.txt,True,
+gemini-2.5-pro,json,run_3.txt,True,
+gemini-2.5-pro,json,run_2.txt,True,
+gemini-2.5-pro,json,run_1.txt,True,
+gemini-2.5-pro,json,run_5.txt,False,Word count (194) not in range [200-300]
+gemini-2.5-pro,json,run_4.txt,True,
+claude-4-sonnet,xml,run_3.txt,True,
+claude-4-sonnet,xml,run_2.txt,True,
+claude-4-sonnet,xml,run_1.txt,True,
+claude-4-sonnet,xml,run_5.txt,True,
+claude-4-sonnet,xml,run_4.txt,True,
+claude-4-sonnet,json,run_3.txt,False,Missing keyword: 'mentor'
+claude-4-sonnet,json,run_2.txt,True,
+claude-4-sonnet,json,run_1.txt,False,Missing keyword: 'mentor'
+claude-4-sonnet,json,run_5.txt,True,
+claude-4-sonnet,json,run_4.txt,True,
+gpt-4o,xml,run_3.txt,False,"Missing keyword: 'wise', Missing keyword: 'loyal', Missing keyword: 'mentor', Missing keyword: 'rival'"
+gpt-4o,xml,run_2.txt,False,"Missing keyword: 'wise', Missing keyword: 'cunning', Missing keyword: 'mentor', Missing keyword: 'rival'"
+gpt-4o,xml,run_1.txt,False,"Missing keyword: 'wise', Missing keyword: 'cunning', Missing keyword: 'mentor'"
+gpt-4o,xml,run_5.txt,False,"Missing keyword: 'wise', Missing keyword: 'rival'"
+gpt-4o,xml,run_4.txt,False,"Missing keyword: 'wise', Missing keyword: 'cunning', Missing keyword: 'mentor', Missing keyword: 'rival'"
+gpt-4o,json,run_3.txt,False,"Missing keyword: 'wise', Missing keyword: 'cunning', Missing keyword: 'mentor', Missing keyword: 'rival'"
+gpt-4o,json,run_2.txt,False,"Missing keyword: 'wise', Missing keyword: 'cunning', Missing keyword: 'mentor', Missing keyword: 'rival'"
+gpt-4o,json,run_1.txt,False,"Missing keyword: 'wise', Missing keyword: 'cunning', Missing keyword: 'mentor', Missing keyword: 'rival'"
+gpt-4o,json,run_5.txt,False,"Missing keyword: 'rival', Missing keyword: 'hidden treasure'"
+gpt-4o,json,run_4.txt,False,"Missing keyword: 'wise', Missing keyword: 'cunning', Missing keyword: 'loyal', Missing keyword: 'mentor', Missing keyword: 'rival'"
+deepseek,xml,run_3.txt,False,"Word count (179) not in range [200-300], Missing keyword: 'mentor'"
+deepseek,xml,run_2.txt,False,"Missing keyword: 'mentor', Missing keyword: 'rival'"
+deepseek,xml,run_1.txt,False,"Word count (179) not in range [200-300], Missing keyword: 'hidden treasure'"
+deepseek,xml,run_5.txt,False,"Word count (183) not in range [200-300], Missing keyword: 'mentor'"
+deepseek,xml,run_4.txt,False,"Word count (197) not in range [200-300], Missing keyword: 'mentor', Missing keyword: 'rival'"
+deepseek,json,run_3.txt,False,"Word count (194) not in range [200-300], Missing keyword: 'mentor'"
+deepseek,json,run_2.txt,False,Missing keyword: 'rival'
+deepseek,json,run_1.txt,False,"Missing keyword: 'mentor', Missing keyword: 'rival'"
+deepseek,json,run_5.txt,False,"Word count (194) not in range [200-300], Missing keyword: 'cunning', Missing keyword: 'mentor'"
+deepseek,json,run_4.txt,False,"Word count (189) not in range [200-300], Missing keyword: 'mentor'"
+gemini-2.5-flash,xml,run_3.txt,True,
+gemini-2.5-flash,xml,run_2.txt,False,Word count (194) not in range [200-300]
+gemini-2.5-flash,xml,run_1.txt,True,
+gemini-2.5-flash,xml,run_5.txt,False,Missing keyword: 'mentor'
+gemini-2.5-flash,xml,run_4.txt,True,
+gemini-2.5-flash,json,run_3.txt,True,
+gemini-2.5-flash,json,run_2.txt,True,
+gemini-2.5-flash,json,run_1.txt,False,Missing keyword: 'hidden treasure'
+gemini-2.5-flash,json,run_5.txt,True,
+gemini-2.5-flash,json,run_4.txt,True,
+glm-4.5,xml,run_3.txt,True,
+glm-4.5,xml,run_2.txt,True,
+glm-4.5,xml,run_1.txt,True,
+glm-4.5,xml,run_5.txt,False,"Word count (179) not in range [200-300], Missing keyword: 'hidden treasure'"
+glm-4.5,xml,run_4.txt,False,Word count (195) not in range [200-300]
+glm-4.5,json,run_3.txt,False,Word count (163) not in range [200-300]
+glm-4.5,json,run_2.txt,False,Missing keyword: 'mentor'
+glm-4.5,json,run_1.txt,True,
+glm-4.5,json,run_5.txt,False,Word count (195) not in range [200-300]
+glm-4.5,json,run_4.txt,True,
+qwen3-235b-A22b-2507,xml,run_3.txt,False,"Word count (337) not in range [200-300], Missing keyword: 'wise', Missing keyword: 'mentor', Missing keyword: 'rival'"
+qwen3-235b-A22b-2507,xml,run_2.txt,False,"Word count (301) not in range [200-300], Missing keyword: 'rival'"
+qwen3-235b-A22b-2507,xml,run_1.txt,False,"Missing keyword: 'cunning', Missing keyword: 'rival', Missing keyword: 'hidden treasure'"
+qwen3-235b-A22b-2507,xml,run_5.txt,False,"Word count (311) not in range [200-300], Missing keyword: 'cunning', Missing keyword: 'loyal', Missing keyword: 'mentor', Missing keyword: 'rival'"
+qwen3-235b-A22b-2507,xml,run_4.txt,False,"Word count (311) not in range [200-300], Missing keyword: 'wise', Missing keyword: 'cunning', Missing keyword: 'rival', Missing keyword: 'hidden treasure'"
+qwen3-235b-A22b-2507,json,run_3.txt,True,
+qwen3-235b-A22b-2507,json,run_2.txt,False,"Word count (322) not in range [200-300], Missing keyword: 'mentor', Missing keyword: 'rival'"
+qwen3-235b-A22b-2507,json,run_1.txt,False,"Word count (316) not in range [200-300], Missing keyword: 'cunning'"
+qwen3-235b-A22b-2507,json,run_5.txt,False,"Word count (306) not in range [200-300], Missing keyword: 'brave', Missing keyword: 'wise', Missing keyword: 'cunning', Missing keyword: 'rival'"
+qwen3-235b-A22b-2507,json,run_4.txt,False,Missing keyword: 'rival'
+kimi-k2,xml,run_3.txt,False,Missing keyword: 'mentor'
+kimi-k2,xml,run_2.txt,True,
+kimi-k2,xml,run_1.txt,True,
+kimi-k2,xml,run_5.txt,False,Missing keyword: 'mentor'
+kimi-k2,xml,run_4.txt,True,
+kimi-k2,json,run_3.txt,True,
+kimi-k2,json,run_2.txt,True,
+kimi-k2,json,run_1.txt,True,
+kimi-k2,json,run_5.txt,True,
+kimi-k2,json,run_4.txt,True,
+grok-3,xml,run_3.txt,True,
+grok-3,xml,run_2.txt,True,
+grok-3,xml,run_1.txt,True,
+grok-3,xml,run_5.txt,True,
+grok-3,xml,run_4.txt,True,
+grok-3,json,run_3.txt,True,
+grok-3,json,run_2.txt,True,
+grok-3,json,run_1.txt,True,
+grok-3,json,run_5.txt,True,
+grok-3,json,run_4.txt,True,

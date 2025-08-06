@@ -1,0 +1,25 @@
+LLM,Format,Runs,Success,Accuracy Rate
+claude-4-sonnet,json,5,3,60.00%
+claude-4-sonnet,xml,5,5,100.00%
+claude-4.1-opus,json,5,4,80.00%
+claude-4.1-opus,xml,5,5,100.00%
+deepseek,json,5,0,0.00%
+deepseek,xml,5,0,0.00%
+gemini-2.5-flash,json,5,4,80.00%
+gemini-2.5-flash,xml,5,3,60.00%
+gemini-2.5-pro,json,5,4,80.00%
+gemini-2.5-pro,xml,5,4,80.00%
+glm-4.5,json,5,2,40.00%
+glm-4.5,xml,5,3,60.00%
+gpt-4o,json,5,0,0.00%
+gpt-4o,xml,5,0,0.00%
+gpt-oss-120b,json,5,2,40.00%
+gpt-oss-120b,xml,5,4,80.00%
+gpt-oss-20b,json,5,0,0.00%
+gpt-oss-20b,xml,5,1,20.00%
+grok-3,json,5,5,100.00%
+grok-3,xml,5,5,100.00%
+kimi-k2,json,5,5,100.00%
+kimi-k2,xml,5,3,60.00%
+qwen3-235b-A22b-2507,json,5,1,20.00%
+qwen3-235b-A22b-2507,xml,5,0,0.00%

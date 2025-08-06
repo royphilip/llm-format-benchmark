@@ -1,0 +1,23 @@
+You are a creative storyteller in a chat. A user has provided character profiles in XML format for a fantasy story. Generate a short story (exactly 200-300 words) that incorporates ALL details from the profiles into a dialogue-heavy narrative. Start with: "Once upon a time in the enchanted forest..." End with: "And so, the adventure continued." Do not add, omit, or change any details. Output ONLY the story.
+
+<characters>
+<character>
+    <name>Elara</name>
+    <trait>brave elf archer</trait>
+    <relationship>loyal to Thorne</relationship>
+    <item>magic bow</item>
+</character>
+<character>
+    <name>Thorne</name>
+    <trait>wise wizard</trait>
+    <relationship>mentor to Elara, rival of Draven</relationship>
+    <item>enchanted staff</item>
+</character>
+<character>
+    <name>Draven</name>
+    <trait>cunning dragon rider</trait>
+    <relationship>rival of Thorne</relationship>
+    <item>fire sword</item>
+    <goal>seeks a hidden treasure</goal>
+</character>
+</characters>
