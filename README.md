@@ -1,5 +1,10 @@
 # LLM Format Parsing Benchmark (JSON vs. XML)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24743317.svg)](https://doi.org/10.5281/zenodo.24743317)
+
+> **Cited by:** Ouyang et al. (2026), [*SkCC: Portable and Secure Skill Compilation for Cross-Framework LLM Agents*](https://arxiv.org/abs/2605.03353), Section 2.2.
+
 This repository contains all the data, prompts, and evaluation scripts for the blog post: **[JSON vs. XML: A Data-Driven Analysis of LLM Parsing Efficiency](https://royphilip.xyz/blog/json-vs-xml-llm-showdown/)**.
 
 This study benchmarks 12 leading LLMs from 8 major AI companies to determine whether JSON or XML is a more effective format for structuring data within complex prompts.
@@ -21,6 +26,7 @@ This study benchmarks 12 leading LLMs from 8 major AI companies to determine whe
 ```
 llm-format-benchmark/
 ├── README.md
+├── CITATION.cff
 ├── LICENSE
 ├── evaluate.py                     # Automated evaluation script
 ├── evaluation_results_detailed.csv # Individual run results
@@ -61,13 +67,13 @@ This repository is designed for full transparency and replicability.
 
 ---
 
-## Contributing & Future Work
+## Contributing & Roadmap
 
-This benchmark represents a snapshot in time as of August 2025. The LLM landscape evolves rapidly, and these results are subject to change as models are updated.
+The `v1.0.0` release locks the August 2025 baseline (12 models, 120 raw outputs) for full reproducibility. Ongoing maintenance focuses on expanding the evaluation harness and adding newer model generations.
 
-This repository is in **low-maintenance mode**. I welcome contributions from the community in the form of Pull Requests for:
-- **New Model Results:** If you run this benchmark on a new model not covered here.
-- **Bug Fixes:** If you find a bug in the `evaluate.py` script.
+Contributions are welcome via Pull Requests:
+- **New Model Runs:** Benchmark results for newer frontier or open-weight models using the standard prompts in `prompts/`.
+- **Harness Improvements:** Bug fixes, schema checks, or evaluation script enhancements in `evaluate.py`.
 
 Please open a PR with your changes, and I will review it as time permits.
 
@@ -88,10 +94,6 @@ If you reference the findings or methodology, please cite the accompanying artic
   url    = {https://royphilip.xyz/blog/json-vs-xml-llm-showdown/}
 }
 ```
-
-### Cited by
-
-Ouyang et al. (2026), [*SkCC: Portable and Secure Skill Compilation for Cross-Framework LLM Agents*](https://arxiv.org/abs/2605.03353), Section 2.2.
 
 ---
 
